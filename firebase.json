@@ -1,0 +1,1 @@
+{"hosting":{"public":"public","ignore":["firebase.json","**/.*","**/node_modules/**"],"redirects":[{"source":"/materials.html","destination":"/#materials","type":302},{"source":"/machines.html","destination":"/#machines","type":302}]}}

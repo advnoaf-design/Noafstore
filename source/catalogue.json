@@ -1,0 +1,394 @@
+[
+  {
+    "id": "1",
+    "category": "vinyl",
+    "name": "NAR B.B-26 Outdoor Vinyl Grey Back Matt Permanent EU",
+    "description": "A self-adhesive vinyl for printed signs and applied graphics.",
+    "image": "/catalogue-photos/bb26-grey.webp"
+  },
+  {
+    "id": "2",
+    "category": "vinyl",
+    "name": "NAR HTGBM Outdoor High Tack Vinyl Grey Back Matt",
+    "description": "A self-adhesive vinyl for printed signs and applied graphics.",
+    "image": "/catalogue-photos/htgbm.webp"
+  },
+  {
+    "id": "3",
+    "category": "vinyl",
+    "name": "NAR HTOVM Outdoor High Tack Vinyl Euro White Matt",
+    "description": "A self-adhesive vinyl for printed signs and applied graphics.",
+    "image": "/catalogue-photos/htovm.webp"
+  },
+  {
+    "id": "4",
+    "category": "vinyl",
+    "name": "NAR HOVMPEU Outdoor High Opacity Vinyl Matt Permanent EU",
+    "description": "A self-adhesive vinyl for printed signs and applied graphics.",
+    "image": "/catalogue-photos/hovmpeu-opacity.webp"
+  },
+  {
+    "id": "5",
+    "category": "vinyl",
+    "name": "NAR HOVMPEU Outdoor Vinyl Matt Permanent EU",
+    "description": "A self-adhesive vinyl for printed signs and applied graphics.",
+    "image": "/catalogue-photos/nar-hovmpeu.webp"
+  },
+  {
+    "id": "6",
+    "category": "vinyl",
+    "name": "NAR RGM Removable Grey Back",
+    "description": "A material for large-format sign and display production. Our team can advise on your application.",
+    "image": "/catalogue-photos/rgm.webp"
+  },
+  {
+    "id": "7",
+    "category": "full-curve-cast",
+    "name": "HEXIS Full Curve Cast Set (Vinyl & Lamination) – France Brand",
+    "description": "A French-brand cast vinyl and lamination set for graphics on curved vehicle bodywork.",
+    "image": "/catalogue-photos/autoface-sf5501.webp"
+  },
+  {
+    "id": "9",
+    "category": "polymeric-semi-curve",
+    "name": "NAR Polymeric Semi Curve (Vinyl & Lamination)",
+    "description": "A NAR polymeric vinyl and lamination set for vehicle graphics on flat panels and moderate curves.",
+    "image": "/catalogue-photos/hexis-hx190wg2.webp"
+  },
+  {
+    "id": "10",
+    "category": "polymeric-semi-curve",
+    "name": "HEXIS Polymeric Semi Curve (Vinyl & Lamination)",
+    "description": "A HEXIS polymeric vinyl and lamination set for printed fleet graphics on flat panels and moderate curves.",
+    "image": "/catalogue-photos/hexis-hx200ntwg2.webp"
+  },
+  {
+    "id": "12",
+    "category": "lamination",
+    "name": "NAR B.B-26 Matt Lamination",
+    "description": "A finishing film applied over printed graphics. Check the finish and compatibility with your chosen print media.",
+    "image": "/catalogue-photos/bb26-lamination.webp"
+  },
+  {
+    "id": "14",
+    "category": "lamination",
+    "name": "NAR NULM Anti-UV Lamination Matt",
+    "description": "A finishing film applied over printed graphics. Check the finish and compatibility with your chosen print media.",
+    "image": "/catalogue-photos/nulm.webp"
+  },
+  {
+    "id": "19",
+    "category": "lamination",
+    "name": "Fulai Floor Lamination Matt",
+    "description": "A finishing film applied over printed graphics. Check the finish and compatibility with your chosen print media.",
+    "image": "/catalogue-photos/fulai-floor-matt.webp"
+  },
+  {
+    "id": "20",
+    "category": "lamination",
+    "name": "Fulai Gloss Lamination",
+    "description": "A finishing film applied over printed graphics. Check the finish and compatibility with your chosen print media.",
+    "image": "/catalogue-photos/fulai-gloss-lamination.webp"
+  },
+  {
+    "id": "21",
+    "category": "lamination",
+    "name": "Fulai Matt Lamination",
+    "description": "A finishing film applied over printed graphics. Check the finish and compatibility with your chosen print media.",
+    "image": "/catalogue-photos/fulai-matt-lamination.webp"
+  },
+  {
+    "id": "23",
+    "category": "fabric",
+    "name": "GLP Backlit Display Fabric 180 GSM",
+    "description": "A printable material for illuminated graphics, where light passes through the artwork from behind.",
+    "image": "/catalogue-photos/glp-backlit180.webp"
+  },
+  {
+    "id": "24",
+    "category": "fabric",
+    "name": "U-LIKE Backlit Fabric 175 GSM FR",
+    "description": "A printable material for illuminated graphics, where light passes through the artwork from behind.",
+    "image": "/catalogue-photos/backlit.webp"
+  },
+  {
+    "id": "25",
+    "category": "fabric",
+    "name": "U-LIKE Black Back Fabric 260 GSM FR",
+    "description": "A printable fabric for textile graphics, exhibition stands and display installations.",
+    "image": "/catalogue-photos/ulike-blackback-260.webp"
+  },
+  {
+    "id": "26",
+    "category": "fabric",
+    "name": "U-LIKE Display Fabric 230 GSM",
+    "description": "A printable fabric for textile graphics, exhibition stands and display installations.",
+    "image": "/catalogue-photos/display.webp"
+  },
+  {
+    "id": "27",
+    "category": "fabric",
+    "name": "U-LIKE Grey Back Fabric 260 GSM FR",
+    "description": "A printable fabric for textile graphics, exhibition stands and display installations.",
+    "image": "/catalogue-photos/ulike-greyback-260.webp"
+  },
+  {
+    "id": "28",
+    "category": "fabric",
+    "name": "U-LIKE Mirror Flag Fabric 110 GSM",
+    "description": "A printable textile for flags and hanging graphics.",
+    "image": "/catalogue-photos/flags.webp"
+  },
+  {
+    "id": "29",
+    "category": "fabric",
+    "name": "U-LIKE Satin Flag Fabric 140 GSM",
+    "description": "A printable textile for flags and hanging graphics.",
+    "image": "/catalogue-photos/ulike-satinflag-140.webp"
+  },
+  {
+    "id": "30",
+    "category": "fabric",
+    "name": "JOHNS Backlit Textile FR",
+    "description": "A printable material for illuminated graphics, where light passes through the artwork from behind.",
+    "image": "/catalogue-photos/johns-backlit-fr.webp"
+  },
+  {
+    "id": "31",
+    "category": "fabric",
+    "name": "JOHNS Black Back Fabric",
+    "description": "A printable fabric for textile graphics, exhibition stands and display installations.",
+    "image": "/catalogue-photos/johns-blackback.webp"
+  },
+  {
+    "id": "32",
+    "category": "banner",
+    "name": "GLP Blackback Banner Matt 510 GSM",
+    "description": "A printable banner material for signage and display projects.",
+    "image": "/catalogue-photos/glp-blackback510.webp"
+  },
+  {
+    "id": "33",
+    "category": "banner",
+    "name": "GLP Coated Blockout Banner Matt 550 GSM",
+    "description": "A printable banner material for signage and display projects.",
+    "image": "/catalogue-photos/glp-blockout550.webp"
+  },
+  {
+    "id": "34",
+    "category": "banner",
+    "name": "GLP Frontlit Banner Matt 510 GSM",
+    "description": "A printable banner material for signage and display projects.",
+    "image": "/catalogue-photos/glp-frontlit510.webp"
+  },
+  {
+    "id": "35",
+    "category": "banner",
+    "name": "GLP Laminated Backlit Flex Matt 510 GSM",
+    "description": "A finishing film applied over printed graphics. Check the finish and compatibility with your chosen print media.",
+    "image": "/catalogue-photos/glp-backlit510.webp"
+  },
+  {
+    "id": "36",
+    "category": "banner",
+    "name": "GLP Scrimless Flex Matt 510 GSM",
+    "description": "A material for large-format sign and display production. Our team can advise on your application.",
+    "image": "/catalogue-photos/glp-scrimless510.webp"
+  },
+  {
+    "id": "37",
+    "category": "banner",
+    "name": "JOHNS P.E Banner",
+    "description": "A printable banner material for signage and display projects.",
+    "image": "/catalogue-photos/johns-pe-banner.webp"
+  },
+  {
+    "id": "38",
+    "category": "specialty-film",
+    "name": "NAR Frosted Window Film",
+    "description": "A decorative window film for a frosted appearance on glass partitions and glazing.",
+    "image": "/catalogue-photos/frosted.webp"
+  },
+  {
+    "id": "39",
+    "category": "specialty-film",
+    "name": "NAR 140 Micron One Way Vision Film",
+    "description": "A perforated film for printed window graphics.",
+    "image": "/catalogue-photos/owv140.webp"
+  },
+  {
+    "id": "40",
+    "category": "specialty-film",
+    "name": "NAR 160 Micron One Way Vision Film",
+    "description": "A perforated film for printed window graphics.",
+    "image": "/catalogue-photos/owv160.webp"
+  },
+  {
+    "id": "41",
+    "category": "specialty-film",
+    "name": "NAR UTF Ultra Transparent Film Vinyl",
+    "description": "A self-adhesive vinyl for printed signs and applied graphics.",
+    "image": "/catalogue-photos/utf.webp"
+  },
+  {
+    "id": "42",
+    "category": "specialty-film",
+    "name": "Fulai Front Print Backlit Film for Eco Solvent & Latex",
+    "description": "A printable material for illuminated graphics, where light passes through the artwork from behind.",
+    "image": "/catalogue-photos/fulai-backlit-film.webp"
+  },
+  {
+    "id": "43",
+    "category": "specialty-film",
+    "name": "Fulai Photo Matt Film for Eco Solvent & Latex",
+    "description": "A film for sign and display projects. Ask about compatibility with your intended application.",
+    "image": "/catalogue-photos/fulai-photo-matt.webp"
+  },
+  {
+    "id": "44",
+    "category": "eco-solvent",
+    "name": "ORIC 1.8m Eco-Solvent Printer",
+    "description": "A wide-format printer for roll media used in signage and printed graphics.",
+    "image": "/catalogue-photos/noaf-pdf-01.webp"
+  },
+  {
+    "id": "45",
+    "category": "eco-solvent",
+    "name": "ORIC 3.2m Eco-Solvent Printer — 2 heads",
+    "description": "A wide-format printer for roll media used in signage and printed graphics.",
+    "image": "/catalogue-photos/noaf-pdf-02.webp"
+  },
+  {
+    "id": "46",
+    "category": "eco-solvent",
+    "name": "ORIC 3.2m Eco-Solvent Printer — 4 heads",
+    "description": "A wide-format printer for roll media used in signage and printed graphics.",
+    "image": "/catalogue-photos/noaf-pdf-03.webp"
+  },
+  {
+    "id": "47",
+    "category": "uv-printers",
+    "name": "ORIC 1.8m UV Printer — 2 heads",
+    "description": "A UV printing machine for sign and display production. Ask which substrates and configurations suit your work.",
+    "image": "/catalogue-photos/noaf-pdf-04.webp"
+  },
+  {
+    "id": "48",
+    "category": "uv-printers",
+    "name": "ORIC 1.8m UV Printer — 4 heads",
+    "description": "A UV printing machine for sign and display production. Ask which substrates and configurations suit your work.",
+    "image": "/catalogue-photos/noaf-pdf-05.webp"
+  },
+  {
+    "id": "49",
+    "category": "uv-printers",
+    "name": "ORIC 6090 UV Printer",
+    "description": "A UV printing machine for sign and display production. Ask which substrates and configurations suit your work.",
+    "image": "/catalogue-photos/noaf-pdf-06.webp"
+  },
+  {
+    "id": "50",
+    "category": "uv-printers",
+    "name": "ORIC 2513 UV Flatbed Printer",
+    "description": "A UV printing machine for sign and display production. Ask which substrates and configurations suit your work.",
+    "image": "/catalogue-photos/noaf-pdf-07.webp"
+  },
+  {
+    "id": "51",
+    "category": "uv-printers",
+    "name": "ORIC OR-1800H UV Printer",
+    "description": "A UV printing machine for sign and display production. Ask which substrates and configurations suit your work.",
+    "image": "/catalogue-photos/noaf-pdf-08.webp"
+  },
+  {
+    "id": "52",
+    "category": "uv-printers",
+    "name": "ORIC OR-2500H UV Printer",
+    "description": "A UV printing machine for sign and display production. Ask which substrates and configurations suit your work.",
+    "image": "/catalogue-photos/noaf-pdf-09.webp"
+  },
+  {
+    "id": "53",
+    "category": "uv-printers",
+    "name": "DOCAN C3200",
+    "description": "A wide-format printing machine for commercial graphics and display production.",
+    "image": "/catalogue-photos/docan-c3200.webp"
+  },
+  {
+    "id": "54",
+    "category": "dtf",
+    "name": "ORIC OR-6202 DTF Printer",
+    "description": "A printer for producing transfers that are applied to garments and textiles.",
+    "image": "/catalogue-photos/noaf-pdf-10.webp"
+  },
+  {
+    "id": "55",
+    "category": "dtf",
+    "name": "ORIC OR-6204 DTF Printer",
+    "description": "A printer for producing transfers that are applied to garments and textiles.",
+    "image": "/catalogue-photos/noaf-pdf-11.webp"
+  },
+  {
+    "id": "56",
+    "category": "dtf",
+    "name": "ORIC H650 Powder Shaker & Colour Fixing Machine",
+    "description": "A finishing unit for the powder application stage of a DTF transfer workflow.",
+    "image": "/catalogue-photos/noaf-pdf-10.webp"
+  },
+  {
+    "id": "57",
+    "category": "cutters",
+    "name": "Vulcan SC-350 Sheet Cutter",
+    "description": "A cutting machine for finishing printed graphics. Ask about supported media and job formats.",
+    "image": "/catalogue-photos/noaf-pdf-12.webp"
+  },
+  {
+    "id": "58",
+    "category": "cutters",
+    "name": "Vulcan FC-500VC Flatbed Cutter",
+    "description": "A cutting machine for finishing printed graphics. Ask about supported media and job formats.",
+    "image": "/catalogue-photos/noaf-pdf-13.webp"
+  },
+  {
+    "id": "59",
+    "category": "cutters",
+    "name": "Vulcan FC-700VC Flatbed Cutter",
+    "description": "A cutting machine for finishing printed graphics. Ask about supported media and job formats.",
+    "image": "/catalogue-photos/noaf-pdf-14.webp"
+  },
+  {
+    "id": "60",
+    "category": "laser",
+    "name": "Line Tech LC-1325 CO2 Laser Engraving & Cutting Machine",
+    "description": "A laser machine for engraving and cutting in sign production.",
+    "image": "/catalogue-photos/noaf-pdf-15.webp"
+  },
+  {
+    "id": "61",
+    "category": "cnc",
+    "name": "Line Tech LR 3 Axis CNC Wood Router",
+    "description": "A CNC router for cutting and shaping panels for signs and displays.",
+    "image": "/catalogue-photos/noaf-pdf-16.webp"
+  },
+  {
+    "id": "62",
+    "category": "laminators",
+    "name": "Lefu MF 1700-D4 Laminator",
+    "description": "A finishing machine for applying a protective laminate to printed graphics. Ask about the working width and films for your jobs.",
+    "image": "/catalogue-photos/noaf-pdf-17.webp"
+  },
+  {
+    "id": "63",
+    "category": "laminators",
+    "name": "Lefu MF 1700-B5 PRO Laminator",
+    "description": "A finishing machine for applying a protective laminate to printed graphics. Ask about the working width and films for your jobs.",
+    "image": "/catalogue-photos/noaf-pdf-18.webp"
+  },
+  {
+    "id": "64",
+    "category": "laminators",
+    "name": "Lefu MF 1700-M5 Laminator",
+    "description": "A finishing machine for applying a protective laminate to printed graphics. Ask about the working width and films for your jobs.",
+    "image": "/catalogue-photos/noaf-pdf-19.webp"
+  }
+]
